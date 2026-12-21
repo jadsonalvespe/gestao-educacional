@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+escola.json
+*.local.json
+planilhas/
+.DS_Store
+.idea/
+.vscode/
