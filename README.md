@@ -32,7 +32,7 @@ A **Gestão Educacional** é o meio-termo aberto e gratuito: uma ferramenta simp
 Só precisa de Python 3.10 ou mais novo. Nenhuma dependência.
 
 ```bash
-git clone https://github.com/jadsonaalvees/gestao-educacional.git
+git clone https://github.com/jadsonalvespe/gestao-educacional.git
 cd gestao-educacional
 ```
 
